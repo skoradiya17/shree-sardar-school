@@ -1,0 +1,503 @@
+
+/* =====================================
+   SHREE SARDAR SCHOOL - MAIN CSS
+   ===================================== */
+
+/* 1. Global Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* 2. Header */
+
+header {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+header p {
+    color: white;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* 3. Navigation Bar */
+
+nav {
+    background-color: #1e6091;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #16324f;
+}
+
+/* 4. Main Content */
+
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h2 {
+    color: #123c69;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #1e6091;
+    text-align: center;
+}
+
+/* 5. Hero Section */
+
+.hero {
+    background: linear-gradient(135deg, #123c69, #1e6091);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: white;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: white;
+    color: #123c69;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #dceeff;
+}
+
+/* 6. About Section */
+
+#about {
+    background-color: #f0f8ff;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#about h2 {
+    color: #003366;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#about p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* 7. School Banner */
+
+.school-banner {
+    background: linear-gradient(120deg, #dceeff, #b5d8f5);
+    text-align: center;
+    padding: 65px 20px;
+    margin: 30px 20px;
+    border-radius: 12px;
+}
+
+.school-banner h2 {
+    color: #123c69;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.school-banner p {
+    color: #333333;
+    font-size: 17px;
+}
+
+/* 8. Mission and Vision */
+
+#mission {
+    padding: 45px 20px;
+    text-align: center;
+    background-color: #f0f8ff;
+}
+
+.mission-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.mission-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border: 1px solid #c5dff5;
+    transition: 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.mission-card h3 {
+    color: #123c69;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* 9. Facilities Section */
+
+#facilities {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+#facilities h2 {
+    color: #123c69;
+    margin-bottom: 30px;
+}
+
+.facility-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.facility-card {
+    background-color: #f0f8ff;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border: 1px solid #c5dff5;
+    transition: 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.facility-card h3 {
+    color: #123c69;
+    margin-bottom: 15px;
+}
+
+.facility-card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* 10. Contact Section */
+
+#contact {
+    background-color: #f0f8ff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #123c69;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* 11. Footer */
+
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+footer .copyright {
+    border-top: 1px solid #ffffff55;
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+/* 12. Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        padding: 10px;
+        gap: 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .facility-container,
+    .mission-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .facility-card,
+    .mission-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .school-banner {
+        margin: 20px 10px;
+        padding: 45px 15px;
+    }
+
+    .school-banner h2 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 30px 15px;
+    }
+}
+
+/* ABOUT US SECTION */
+
+.about-section {
+    padding: 70px 8%;
+    background: #f4f8fc;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.section-tag {
+    color: #e69b25;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    color: #123b68;
+    margin: 15px 0;
+}
+
+.about-content p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: #123b68;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about-btn:hover {
+    background: #e69b25;
+}
+
+.about-card {
+    flex: 1;
+    background: white;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.about-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    color: #123b68;
+    font-size: 24px;
+}
+
+.about-card h4 {
+    color: #123b68;
+    margin-top: 20px;
+}
+
+.about-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.about-card hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 29px;
+    }
+
+    .about-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ABOUT PAGE */
+
+.about-page {
+    padding: 50px 20px;
+    background-color: #f0f8ff;
+}
+
+.about-page > h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about-page-card {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.about-page-card h3 {
+    color: #123c69;
+    margin-bottom: 15px;
+}
+
+.about-page-card p {
+    line-height: 1.8;
+    color: #444;
+}
+
+@media (max-width: 600px) {
+    .about-page-card {
+        padding: 25px 18px;
+    }
+}
